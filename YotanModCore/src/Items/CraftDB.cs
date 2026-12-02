@@ -74,6 +74,7 @@ namespace YotanModCore.Items
 		{
 			{ "bench_cassie", 16 }, // "Cassies Workbench" -- uses same crafts as Cassie NPC
 			{ "machine_cassie", 31 }, // Uses benches added to its inventory
+			{ "bench_mermaid", 21 }, // Uses same crafts as Mermaid NPC -- v0.6.0.9
 		};
 
 		/// <summary>

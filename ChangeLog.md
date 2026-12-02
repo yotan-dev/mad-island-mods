@@ -10,6 +10,12 @@ Each mod has its own version which follows SemVer.
 
 ## Unreleased
 
+## v2026.12.01
+
+### YotanModCore v2.6.1
+- Detection for v0.6.0.{8,9,10,11}
+- Detection for mermaid_bench (v0.6.0.10+)
+
 
 ## v2026.11.20
 
