@@ -62,6 +62,14 @@ namespace YoUnnoficialPatches.Patches
 				AnimationName = "A_idle",
 				MaterialName = "boyfriend_01_boyfriend_013",
 			},
+
+			// Takumi x Female Native (Forced)
+			new TargetMosaic() { // v0.6.0.10+
+				GetPrefab = () => Managers.sexMN.sexList[6].sexObj[2], // "boyfriend_01_rapes_gengirl_01_prefab",
+				AnimPath = "Scale/Anim",
+				AnimationName = "A_Attack_loop",
+				MaterialName = "boyfriend_01_rapes_gengirl_01_boyfriend_01_rapes_gengirl_013",
+			},
 		];
 
 		internal static void Apply() {
@@ -92,7 +100,9 @@ namespace YoUnnoficialPatches.Patches
 
 					// Find the material and set the block size
 					bool found = false;
+					var materialNames = new List<string>();
 					foreach (var material in skelAnim.GetComponent<MeshRenderer>().sharedMaterials) {
+						materialNames.Add(material.name);
 						if (material.name == target.MaterialName) {
 							material.SetFloat("_BlockSize", GameInfo.CensorBlockSize);
 							found = true;
@@ -101,7 +111,7 @@ namespace YoUnnoficialPatches.Patches
 					}
 
 					if (!found) {
-						throw new Exception($"Could not find material {target.MaterialName} on {name}");
+						throw new Exception($"Could not find material {target.MaterialName} on {name}. Available materials: {string.Join(", ", materialNames)}");
 					}
 				} catch (Exception ex) {
 					PLogger.LogError($"Failed to fix mosaic for {name}: {ex.Message}");

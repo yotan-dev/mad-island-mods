@@ -16,6 +16,9 @@ Each mod has its own version which follows SemVer.
 - Detection for v0.6.0.{8,9,10,11}
 - Detection for mermaid_bench (v0.6.0.10+)
 
+### YoUnnoficialPatches v0.6.0
+- Fix uncensor for Takumi x Female Native (Forced) (v0.6.0.10+ content)
+
 
 ## v2026.11.20
 
