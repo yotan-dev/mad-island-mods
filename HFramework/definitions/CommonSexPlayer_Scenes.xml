@@ -460,6 +460,26 @@
 				</Performer>
 				<Performer id="HF_Takumi_Yona_Friendly_Normal" />
 				<Performer id="HF_Takumi_YoungLady_Friendly_Normal" />
+
+				<!-- New in v0.6.0.10 -->
+				<Performer id="HF_Reika_YoungMan_Friendly_Cowgirl">
+					<PerformConditions>
+						<Condition xsi:type="SexTypeCheck" value="1" />
+					</PerformConditions>
+				</Performer>
+
+				<!-- this is actually != 1 ; not supported in legacy system. -->
+				<Performer id="HF_Reika_YoungMan_Friendly_RevCowgirl">
+					<PerformConditions>
+						<Condition xsi:type="SexTypeCheck" value="0" />
+					</PerformConditions>
+				</Performer>
+				<Performer id="HF_Reika_YoungMan_Friendly_RevCowgirl">
+					<PerformConditions>
+						<Condition xsi:type="SexTypeCheck" value="3" />
+					</PerformConditions>
+				</Performer>
+
 			</Performers>
 		</Scene>
 	</Scenes>

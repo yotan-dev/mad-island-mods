@@ -19,6 +19,11 @@ Each mod has its own version which follows SemVer.
 ### YoUnnoficialPatches v0.6.0
 - Fix uncensor for Takumi x Female Native (Forced) (v0.6.0.10+ content)
 
+### HFramework v1.3.4
+- Support for v0.6.0.{10,11} content (Legacy, modern is partial)
+  - Modern mode will intentionally be missing some content until all scenes are ported,
+    then all NPC combination will be added
+
 
 ## v2026.11.20
 

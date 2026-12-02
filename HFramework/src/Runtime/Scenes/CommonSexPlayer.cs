@@ -206,6 +206,7 @@ namespace HFramework.Scenes
 				break;
 
 			case NpcID.Takumi: // 7
+			case NpcID.Keigo: // 8
 				Managers.mn.randChar.SetCharacter(this.TmpSex, this.Npc, this.Player);
 				break;
 			}
