@@ -227,6 +227,10 @@ namespace YotanModCore
 				{ "2026/11/25--00:38:01", ToVersion("0.6.0.9")}, // Beta
 				{ "2026/11/29--15:32:45", ToVersion("0.6.0.10")}, // Beta
 				{ "2026/12/02--02:48:23", ToVersion("0.6.0.11")}, // Beta
+				{ "2026/12/03--13:34:06", ToVersion("0.6.0.12")}, // Beta
+				{ "2026/12/04--21:09:27", ToVersion("0.6.0.13")}, // Beta
+				{ "2026/12/06--16:45:29", ToVersion("0.6.0.14")}, // Beta
+				{ "2026/12/07--15:07:59", ToVersion("0.6.0.15")}, // Beta
 			};
 
 			if (buildDateVersion.ContainsKey(buildTimestamp))
