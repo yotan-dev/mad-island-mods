@@ -47,5 +47,6 @@ namespace HFramework.SexScripts.Info
 	{
 		public int SexType { get; set; }
 		public Vector3 Pos { get; set; }
+		public bool OnBed { get; set; }
 	}
 }

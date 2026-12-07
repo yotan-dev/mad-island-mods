@@ -13,10 +13,11 @@ namespace HFrameworkLoader.Patches
 			CommonStates nCommon,
 			Vector3 pos,
 			int sexType,
+			bool onBed,
 			ref IEnumerator __result
 		)
 		{
-			return Plugin.Bridge.SexManager_Pre_CommonSexPlayer(pCommon, nCommon, pos, sexType, ref __result);
+			return Plugin.Bridge.SexManager_Pre_CommonSexPlayer(pCommon, nCommon, pos, sexType, onBed, ref __result);
 		}
 	}
 }

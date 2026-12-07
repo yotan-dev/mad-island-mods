@@ -88,9 +88,12 @@ namespace HFramework.ScriptNodes.PrefabSetup
 			var prefab = this.Instantiator.CreatePrefab(position);
 			this.Context.ScriptPlace.SetUser(prefab);
 
-			// Pos offset only in CommonSexNpc
+			// Offset the prefab position when using a bed/other object.
 			// CommonSexNpc -> new Vector3(0.0f, 0.0f, 0.02f)
-			prefab.transform.position += this.PositionOffset;
+			// CommonSexPlayer -> new Vector3(0, 0, -0.02f) (as of v0.6.0.13)
+			if (!this.Context.ScriptPlace.IsGround()) {
+				prefab.transform.position += this.PositionOffset;
+			}
 			var currentPlayer = CommonUtils.GetActivePlayer();
 			foreach (var npc in this.Context.Actors) {
 				npc.Angle = npc.Common.nMove.searchAngle;

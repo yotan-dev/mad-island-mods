@@ -792,7 +792,7 @@ MonoBehaviour:
   AppearanceSetter:
     rid: 896239005865082912
   StopNpcReaction: 1
-  PositionOffset: {x: 0, y: 0, z: 0}
+  PositionOffset: {x: 0, y: 0, z: -0.02}
   PositionSource: 0
   references:
     version: 2

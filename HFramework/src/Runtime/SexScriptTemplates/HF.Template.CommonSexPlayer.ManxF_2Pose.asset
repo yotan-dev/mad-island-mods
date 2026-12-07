@@ -1080,13 +1080,13 @@ MonoBehaviour:
   ScriptState: 0
   Started: 0
   GUID: b5a7d4a616e0a5c43ad78fb84e59d13e
-  Position: {x: 661, y: -580.25}
+  Position: {x: 661, y: -579.49994}
   Instantiator:
     rid: 896239005865082911
   AppearanceSetter:
     rid: 896239005865082912
   StopNpcReaction: 1
-  PositionOffset: {x: 0, y: 0, z: 0}
+  PositionOffset: {x: 0, y: 0, z: -0.02}
   PositionSource: 0
   references:
     version: 2

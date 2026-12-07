@@ -186,7 +186,7 @@ namespace HFramework.SexScripts
 
 					case SexScriptTypes.CommonSexPlayer: {
 							if (info is PlayerSexInfo playerInfo) {
-								var legacyScene = new CommonSexPlayer(actors[0], actors[1], playerInfo.Pos, playerInfo.SexType);
+								var legacyScene = new CommonSexPlayer(actors[0], actors[1], playerInfo.Pos, playerInfo.SexType, playerInfo.OnBed);
 								actors = Utils.SortActors(actors);
 								if (ScenesManager.Instance.HasPerformer(legacyScene, PerformerScope.Sex, actors)) {
 									candidates.Add(() => legacyScene.Run());

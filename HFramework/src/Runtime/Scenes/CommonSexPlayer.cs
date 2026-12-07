@@ -33,6 +33,8 @@ namespace HFramework.Scenes
 
 		public readonly int Type;
 
+		public readonly bool OnBed;
+
 		private readonly CommonStates[] Actors;
 
 		private Vector3 Position;
@@ -49,12 +51,13 @@ namespace HFramework.Scenes
 
 		private readonly CommonSexPlayerMenuPanel MenuPanel;
 
-		public CommonSexPlayer(CommonStates playerCommon, CommonStates npcCommon, Vector3 pos, int sexType)
+		public CommonSexPlayer(CommonStates playerCommon, CommonStates npcCommon, Vector3 pos, int sexType, bool onBed = false)
 			: base(Name)
 		{
 			this.Player = playerCommon;
 			this.Npc = npcCommon;
 			this.Type = sexType;
+			this.OnBed = onBed;
 			this.Position = pos;
 			this.Actors = Utils.SortActors(playerCommon, npcCommon);
 
@@ -282,6 +285,9 @@ namespace HFramework.Scenes
 					this.tmpCommonSex = this.InstantiateFreeList(list, index2, pos, Quaternion.identity);
 			*/
 
+			if (this.OnBed) {
+				this.TmpSex.transform.position += new Vector3(0, 0, -0.02f);
+			}
 			this.SetupTmpSex();
 
 			SexMeter.Instance.Init(this.Position + new Vector3(1f, 1f, 0f), 0.3f);

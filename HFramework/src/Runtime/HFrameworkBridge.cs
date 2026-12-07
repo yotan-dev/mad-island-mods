@@ -189,13 +189,14 @@ namespace HFramework
 
 		#region CommonSexPlayer
 
-		public bool SexManager_Pre_CommonSexPlayer(CommonStates pCommon, CommonStates nCommon, Vector3 pos, int sexType, ref IEnumerator __result) {
+		public bool SexManager_Pre_CommonSexPlayer(CommonStates pCommon, CommonStates nCommon, Vector3 pos, int sexType, bool onBed, ref IEnumerator __result) {
 			if (Coop.IsSupported && Coop.InNetworkScene(pCommon))
 				return true;
 
 			var info = new PlayerSexInfo {
 				Pos = pos,
 				SexType = sexType,
+				OnBed = onBed,
 			};
 			var actors = new CommonStates[] { pCommon, nCommon };
 

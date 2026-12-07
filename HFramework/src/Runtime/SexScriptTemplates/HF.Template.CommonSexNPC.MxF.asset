@@ -19,6 +19,7 @@ MonoBehaviour:
   Position: {x: 1023.2942, y: 389.04175}
   Duration: 20
   AnimationName: A_Loop_01
+  UseDurationModifier: 0
 --- !u!114 &-8139114836365925751
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -146,8 +147,9 @@ MonoBehaviour:
   ScriptState: 0
   Started: 0
   GUID: 2dc89272eb498d941a1503bb289d98f8
-  Position: {x: 609.0616, y: 206.5}
+  Position: {x: 609, y: 206.5}
   Child: {fileID: -6465540745351693633}
+  FailIfControlled: 1
 --- !u!114 &-6465540745351693633
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -326,6 +328,7 @@ MonoBehaviour:
   Position: {x: 1023.2942, y: 466.04175}
   Duration: 1
   AnimationName: A_Loop_02
+  UseDurationModifier: 0
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -410,6 +413,7 @@ MonoBehaviour:
   Position: {x: 1024, y: 714.2002}
   Duration: 8
   AnimationName: A_Finish_idle
+  UseDurationModifier: 0
 --- !u!114 &485627428291047422
 MonoBehaviour:
   m_ObjectHideFlags: 0
