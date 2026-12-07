@@ -10,6 +10,16 @@ Each mod has its own version which follows SemVer.
 
 ## Unreleased
 
+## v2026.12.07
+
+### YotanModCore v2.6.2
+- Detection for v.6.0.{12,13,14,15}
+
+### HFramework v1.3.5
+- Align with new fixeese from v0.6.0.{12,13,14,15}
+  - CommonSexPlayer on bed now get a slight offset for better alignment
+  - **Technical:** `MakeSexPrefab` offset config will now only apply for SexPlaces (e.g. beds)
+
 ## v2026.12.01
 
 ### YotanModCore v2.6.1
