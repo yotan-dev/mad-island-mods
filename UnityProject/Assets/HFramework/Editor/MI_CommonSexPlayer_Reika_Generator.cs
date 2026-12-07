@@ -109,6 +109,40 @@ namespace HFramework
 				ObjIndex = 0
 			});
 			#endregion
+
+			#region Case 89 - YoungMan
+			var youngMan1_17 = this.CreateMxF(new MxFConfig {
+				UniqueID = "HF.CommonSexPlayer.1-17_YoungMan",
+				Name = "1-17",
+				Description = "Original scene",
+				AnimationPrefix = "A_",
+				MaleNpcID = NpcID.YoungMan, // 89
+				FemaleNpcID = NpcID.Reika, // 5
+				Pregnancy = ~Pregnant.PregnancyStatus.PregnantReady,
+				ListIndex = 1,
+				ObjIndex = 17
+			});
+			youngMan1_17.Info.ExecuteConditions = new() {
+				new(new SexType(1))
+			};
+
+			var youngMan1_12 = this.CreateMxF(new MxFConfig {
+				UniqueID = "HF.CommonSexPlayer.1-12_YoungMan",
+				Name = "1-12",
+				Description = "Original scene",
+				AnimationPrefix = "A_",
+				MaleNpcID = NpcID.YoungMan, // 89
+				FemaleNpcID = NpcID.Reika, // 5
+				Pregnancy = ~Pregnant.PregnancyStatus.PregnantReady,
+				ListIndex = 1,
+				ObjIndex = 12
+			});
+			youngMan1_12.Info.ExecuteConditions = new() {
+				new(new SexType(0, 2)) // TODO: Not 1
+			};
+
+
+			#endregion
 			this.Save();
 		}
 	}
